@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/kefan-logo.png" width="128" alt="KeFan 双风扇 Logo"></p>
 <h1 align="center">KeFan</h1>
 
-KeFan 是一个 macOS 菜单栏小工具。每个自定义档位分别保存左、右风扇的目标转速。
+KeFan 是一款独立开发的 macOS 菜单栏工具，专门用来自定义风扇转速。你可以分别设置左、右风扇的目标转速，保存为档位，再从菜单栏一键切换。
 
 - 点击菜单栏风扇图标看当前转速。**Default** 把风扇交给 macOS，**Full** 使用各自的最高转速。
 - 点击齿轮编辑档位。拖动档位右侧的把手可重排，菜单栏即时同步。已有 KeFan 档位和顺序可直接读取。
@@ -24,4 +24,6 @@ bash Scripts/package-release.sh
 /Applications/KeFan.app/Contents/MacOS/KeFan --status
 ```
 
-应用使用 SwiftUI、IOKit 和系统 XPC，构建无需下载第三方依赖。项目历史和出处见 [NOTICE.md](NOTICE.md)。
+风扇读写和控制服务均为自行实现。应用只使用 macOS 系统框架，无第三方代码依赖。
+
+项目采用 [MIT 许可证](LICENSE)。
